@@ -16,28 +16,16 @@
  */
 
 // Atlassian Jira Libraries
+
 import com.atlassian.jira.component.ComponentAccessor
 import com.atlassian.jira.event.issue.IssueEvent
-import com.atlassian.jira.event.type.EventType
-import com.atlassian.jira.issue.Issue
-import com.atlassian.jira.issue.MutableIssue
-import com.atlassian.jira.issue.changehistory.ChangeHistoryManager
-import com.atlassian.jira.issue.history.ChangeItemBean
-import com.atlassian.jira.issue.priority.Priority
-import com.atlassian.jira.issue.issuetype.IssueType
-import com.atlassian.jira.project.Project
 import com.atlassian.jira.user.ApplicationUser
-import com.atlassian.jira.user.util.UserManager
+import groovy.json.JsonOutput
+import groovy.json.JsonSlurper
 
 // Groovy and Java Libraries
-import groovy.json.JsonSlurper
-import groovy.json.JsonOutput
-import groovy.transform.Field
-import org.apache.log4j.Logger
-import java.net.HttpURLConnection
-import java.net.URL
-import java.net.URLEncoder
 
+import org.apache.log4j.Logger
 // ============================================================================
 // CONFIGURATION - Update these values with your Azure AD credentials
 // ============================================================================
