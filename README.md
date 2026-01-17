@@ -49,13 +49,16 @@ ScriptRunner listeners for Jira Data Center that send Microsoft Teams notificati
 ```
 teams_bot/
 ├── README.md
+├── pom.xml                                      # Maven dependencies
 ├── scripts/
 │   ├── TeamsNotificationListener.groovy         # Personal 1:1 notifications
 │   └── TeamsChannelNotificationListener.groovy  # Channel notifications
 └── docs/
     ├── azure-setup.md                           # Azure AD configuration
     ├── scriptrunner-configuration.md            # ScriptRunner setup
-    └── channel-setup.md                         # Channel configuration guide
+    ├── channel-setup.md                         # Channel configuration guide
+    ├── architecture-overview.md                 # System architecture diagrams
+    └── roadmap.md                               # Future plans & limitations
 ```
 
 ## Quick Start
@@ -128,7 +131,7 @@ See [docs/channel-setup.md](docs/channel-setup.md) for detailed instructions.
 
 ---
 
-See [docs/scriptrunner-configuration.md](docs/scriptrunner-configuration.md) for general ScriptRunner setup.
+See [docs/scriptrunner-configuration.md](docs/scriptrunner-setup.md) for general ScriptRunner setup.
 
 ## Requirements
 
@@ -171,6 +174,16 @@ When an issue is assigned, the user receives a Teams message like:
 - Rotate client secrets before expiration
 - Use least-privilege permissions
 - Review listener logs periodically
+
+## Documentation
+
+| Document | Description |
+|----------|-------------|
+| [Architecture Overview](docs/architecture-overview.md) | System architecture, data flow diagrams, component details |
+| [Roadmap](docs/roadmap.md) | Future enhancements, nice-to-haves, obstacles & limitations |
+| [Azure Setup](docs/azure-setup.md) | Azure AD app registration guide |
+| [ScriptRunner Config](docs/scriptrunner-setup.md) | Jira listener configuration |
+| [Channel Setup](docs/channel-setup.md) | Teams channel webhook configuration |
 
 ## License
 
