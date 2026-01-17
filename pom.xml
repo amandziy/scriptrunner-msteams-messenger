@@ -5,7 +5,7 @@
     <modelVersion>4.0.0</modelVersion>
 
     <groupId>com.company.jira</groupId>
-    <artifactId>teams-notification-scripts</artifactId>
+    <artifactId>scriptrunner-msteams-messenger</artifactId>
     <version>1.0.0</version>
     <packaging>jar</packaging>
 
