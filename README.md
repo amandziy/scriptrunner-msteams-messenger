@@ -1,4 +1,4 @@
-# Jira-to-Teams Assignment Notifier
+# Jira-to-Teams Notifier
 
 ScriptRunner listeners for Jira Data Center that send Microsoft Teams notifications when Jira issues are assigned.
 
